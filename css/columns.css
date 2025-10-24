@@ -58,9 +58,13 @@
 #redes_sociales ul li a div {
     display: inline-block;
 }
-#redes_sociales .icon{
+#redes_sociales .icon  {
+    height: 15px;
+    background-image: url(/Imagenes/twitter.png);
+}
+#redes_sociales .icon .facebook {
     height: 17px;
-    background-image: url(imagenes/icono_redes.png); 
+    background-image: url(/Imagenes/facebook.png); 
 }
 #pinguino {
     width: 154px;
@@ -71,5 +75,5 @@
     bottom: -68px;
     border: 1px solid #666;
     background-color: #8c9797;
-    background-image: url(imagenes/aside.png);
+    background-image: url(/Imagenes/pinguino.png);
 }

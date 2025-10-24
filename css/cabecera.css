@@ -14,8 +14,7 @@
     width: 245px;
     height: 246px;
     border: 1px solid #666;
-    background-image: url(imagenes/logo1.png);
-   }
+    background-image: url(/Imagenes/logo.png);
 
 #header_principal form {
     position: relative;
