@@ -3,22 +3,29 @@
     width: 912px;
     height: 63px;
     margin: 20px auto 20px auto;
-    border: 1px solid #666;
-    background-color: rgba(184, 187, 187,0.5);
+    border: none !important;
+    background-image: url(/Imagenes/bge.png);
+    background-repeat: cover ;
+    background-position: center;
 }
-#banner .text1 ,
+#banner .text1,
 #banner .text2 {
     position: relative;
     display: inline-block;
     margin-top: 15px;
     font-weight: bold;
-    border: 1px solid #666;
+    color: white; 
+    border: none; 
+    background: transparent; 
+    
 }
 #banner .text1 {
     font-size: 24px;
     margin-left: 23px;
+    color: white;
 }
 #banner .text2 {
     font-size: 16px;
     margin-left: 53px;
+    color: white;
 }

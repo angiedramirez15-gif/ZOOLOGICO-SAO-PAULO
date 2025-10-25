@@ -1,20 +1,20 @@
 #header_principal, #galeria {
     float: left;
 }
-
-
 #header_principal {
     position: relative;
     width: 245px;
-    margin-left: 30px; 
- 
+    margin-left: 30px;
 }
 
 #header_principal .logo {
     width: 245px;
     height: 246px;
-    border: 1px solid #666;
+    border: none !important;
     background-image: url(/Imagenes/logo.png);
+    background-size: cover;
+    background-position: center;
+}
 
 #header_principal form {
     position: relative;
@@ -25,38 +25,42 @@
 #header_principal form label {
     display: block; 
     font-weight: bold; 
-    }
+    color: #b4253f;
+}
 
 #header_principal form input[type="text"] {
-    border: 1px solid #999;
+    border: none !important;
     padding: 5px 10px 5px 10px;
-    }
+}
 
 #header_principal form button {
-    background-color: #8c9797; 
+    background-color: #b4253f; 
     color: #fff;
     padding: 5px 10px 5px 10px; 
 }
-
 
 #galeria {
     position: relative;
     width: 647px;
     margin: 21px 0 0 13px;
     height: 307px;
-    border: 1px solid #666;
-    background-color: rgba(184, 187, 187,0.5);
+    border: none !important;
+    background-image: url(/Imagenes/bgg.png);
 }
+
 #galeria figure {
-   position:relative;
-   display: inline-block;
-   text-align: center;
-   margin: 20px 0px 0px 20px;
-   border: 1px dashed #666;
-   background-color: rgba(184, 187, 187,0.5);
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    margin: 20px 0px 0px 20px;
+    border: none !important;
+    background-color: none;
 }
+
 #galeria img {
-   width: 101px;
-   height: 101px;
-   border: 1px solid #666;
+  width: 101px;
+  height: 101px;
+  border: none !important;
 }
+
+

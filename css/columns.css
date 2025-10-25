@@ -1,32 +1,37 @@
 .col {
     position: relative;
     float:left;
-    border: 1px solid #666;
-    background-color: rgba(184, 187, 187,0.3);
+    border: none !important;
+    background-color:none;
+   
 }
 .col header {
     margin-bottom: 15px;
-    border-bottom: 1px solid #666;
+    border-bottom: none !important;
 }
 .col header h2 {
     font-size: 20px;
+    color: #d21e51;
+    text-decoration: none;
 }
 .col header h3 {
     font-size: 14px;
+    text-decoration: none;
+    color: #d21e51;
 }
 .col article {
     font-size: 14px;
     padding-bottom: 15px;
     margin-bottom: 15px;
-    border: 1px dashed #666;
+    border: none !important;
 }
 .col article:last-of-type {
     border: 0px !important;
 }
 .col article header {
     margin-bottom: 8px;
-    border-bottom: 1px dashed #666;
-    background-color: rgba(184, 187, 187,0.5); 
+    border-bottom: none !important;
+    background-color:none; 
 }
 #noticias {
     width: 195px;
@@ -35,6 +40,7 @@
 #animal_mes {
     width: 438px;
     margin-left: 30px;
+    
 }
 #animales_mes img {
     width: 438px;
@@ -42,6 +48,7 @@
 }
 #redes_sociales {
     margin-left: 20px;
+    border: none !important;
 }
 #redes_sociales ul li {
     list-style: none;
@@ -53,18 +60,11 @@
     width: 21px;
     height: 19px;
     background-repeat: no-repeat;
-    background-size: 100%;
+    
 }
 #redes_sociales ul li a div {
     display: inline-block;
-}
-#redes_sociales .icon  {
-    height: 15px;
-    background-image: url(/Imagenes/twitter.png);
-}
-#redes_sociales .icon .facebook {
-    height: 17px;
-    background-image: url(/Imagenes/facebook.png); 
+    color: rgb(144, 79, 56);
 }
 #pinguino {
     width: 154px;
@@ -73,7 +73,19 @@
     position: absolute;
     right: 30px;
     bottom: -68px;
-    border: 1px solid #666;
-    background-color: #8c9797;
+    border: none !important;
+    background-color: none;
     background-image: url(/Imagenes/pinguino.png);
 }
+#contenido_inferior {
+  display: flex;
+}
+
+p {
+    color: rgb(144, 79, 56);
+}
+
+
+
+
+

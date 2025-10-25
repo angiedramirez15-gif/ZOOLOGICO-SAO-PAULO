@@ -1,182 +1,133 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="iso-639"/>
-    <meta name="author" content="Daniela Ramirez">
-    <meta name=""keywords" content="HTML, CSS, JavaScript">
-    <title>Zoologico Sao paulo</title>
-    <link href="css/layout.css"rel="stylesheet" media="screen"> 
-    <link href="css/nav.css"rel="stylesheet" media="screen"> 
-    <link href="css/cabecera.css"rel="stylesheet" media="screen">
-    <link href="css/banner_medio.css"rel="stylesheet" media="screen">
-    <link href="css/columns.css" rel="stylesheet" media="screen"> 
-    <link href="css/pie_de_pagina.css" rel="stylesheet" media="screen">
+<meta charset="utf-8" />
+<meta name="author" content="Daniela Ramirez" />
+<meta name="keywords" content="HTML, CSS, JavaScript" />
+<title>Zoologico Sao Paulo</title>
+
+<link href="css/layout.css" rel="stylesheet" media="screen"> 
+<link href="css/nav.css" rel="stylesheet" media="screen"> 
+<link href="css/cabecera.css" rel="stylesheet" media="screen">
+<link href="css/banner_medio.css" rel="stylesheet" media="screen">
+<link href="css/columns.css" rel="stylesheet" media="screen"> 
+<link href="css/pie_de_pagina.css" rel="stylesheet" media="screen">
 </head>
+
 <body>
-    <nav id="nav_principal"> 
-        <ul>
-            <li class="activo"><a href="#" >Home</a></li>
-            <li><a href="#">Zoologico</a></li>
-            <li><a href="#">Visitantes</a></li>
-            <li><a href="#">Ingresso</a></li>
-            <li><a href="#">Eventos</a></li>
-            <li><a href="#">Galeria</a></li>
-            <li><a href="#">Contacto</a></li>
-        </ul>
-      <div class="div_clear_both"></div>
-    </nav>
-<div id="contenedor_principal"> 
-  <header id="header_principal">
-    <div class="logo"></div>
-    <form action="#">
-      <label>Newsletter</label>
-      <input type="text" placeholder="insira seu email"/>
-      <button>ok</button>
-    </form>
-  </header>
-  <div id="galeria">  
-             <figure>
-                <img src="/Imagenes/lobo.png"  alt="lobo.png"/>
-                <figcaption>Lobo</figcaption>
-             </figure>
-             <figure>
-                <img src="/Imagenes/elefante.png"  alt="elefante.png"/>
-                <figcaption>Elefante</figcaption>
-             </figure>
-             <figure> 
-               <figure>
-                <img src="/Imagenes/mico.png"  alt="mico.png"/>
-                <figcaption>Mico leao</figcaption>
-             </figure> 
-                <img src="/Imagenes/mariposa.png"  alt="mariposa.png"/>
-                <figcaption>Mariposa</figcaption>
-             </figure>
-             <figure>
-                <img src="/Imagenes/leon.png"  alt="leon.png"/>
-                <figcaption>Leon</figcaption>
-             </figure>
-             <figure>
-                <img src="/Imagenes/cobra.png" alt="cobra.png"/>
-                <figcaption>Cobra</figcaption>
-             </figure>
-             <figure>
-                <img src="Imagenes/gorila.png"  alt="gorila.png"/>
-                <figcaption>Gorila</figcaption>
-             </figure>
-             <figure>
-                <img src="Imagenes/tortuga.png"  alt="tortuga.png"/>
-                <figcaption>Tortuga</figcaption>
-               </figure>
-             <figure>
-                <img src="/Imagenes/tucan.png"  alt="tucan.png"/>
-                <figcaption>Tucan</figcaption>
-             </figure>
-             <figure>
-                <img src="/Imagenes/galeria.png"  alt="galeria.png"/>
-                <figcaption>Galeria</figcaption>
-             </figure>
-               
-        </div>
-   <div class="div_clear_both"></div>
+  <!-- NAV -->
+  <nav id="nav_principal"> 
+    <ul>
+      <li class="activo"><a href="#">Home</a></li>
+      <li><a href="#">Zoologico</a></li>
+      <li><a href="#">Visitantes</a></li>
+      <li><a href="#">Ingresso</a></li>
+      <li><a href="#">Eventos</a></li>
+      <li><a href="#">Galeria</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+    <div class="div_clear_both"></div>
+  </nav>
+  <div id="contenedor_principal"> 
+    <header id="header_principal">
+      <div class="logo"></div>
+      <form action="#">
+        <label>Newsletter</label>
+        <input type="text" placeholder="insira seu email"/>
+        <button>ok</button>
+      </form>
+    </header>
+    <div id="galeria">
+      <figure><img src="Imagenes/lobo.png" alt="Lobo"/><figcaption>Lobo Guará</figcaption></figure>
+      <figure><img src="Imagenes/elefante.png" alt="Elefante"/><figcaption>Elefante</figcaption></figure>
+      <figure><img src="Imagenes/mico.png" alt="Mico Leão"/><figcaption>Mico Leão</figcaption></figure>
+      <figure><img src="Imagenes/mariposa.png" alt="Borboleta"/><figcaption>Borboleta</figcaption></figure>
+      <figure><img src="Imagenes/leon.png" alt="León"/><figcaption>Leão</figcaption></figure>
+      <figure><img src="Imagenes/cobra.png" alt="Cobra"/><figcaption>Cobra</figcaption></figure>
+      <figure><img src="Imagenes/gorila.png" alt="Gorila"/><figcaption>Gorila</figcaption></figure>
+      <figure><img src="Imagenes/tortuga.png" alt="Tartaruga"/><figcaption>Tartaruga</figcaption></figure>
+      <figure><img src="Imagenes/tucan.png" alt="Tucano"/><figcaption>Tucano</figcaption></figure>
+      <figure><img src="Imagenes/galeria.png" alt="Galeria"/><figcaption>Galeria</figcaption></figure>
+    </div>
 
-<aside id="banner">
-  <h1 class="text text1">Evento Especial: </h1>
-  <h2 class="text text2">venha trilhar o caminho da serpente- A maior exposicao de serpentes</h2>
-</aside>
+    <div class="div_clear_both"></div>
 
-<section class="col" id="noticias">
-  <header>
-    <h2>Noticias</h2>
-  </header>
+    <aside id="banner">
+      <h1 class="text text1">Evento Especial:</h1>
+      <h2 class="text text2">Venha trilhar o caminho da serpente - A maior exposicao de serpentes</h2>
+    </aside>
+    <div id="contenido_inferior">
+      <section class="col" id="noticias">
+        <header><h2>Noticias</h2></header>
+        <article>
+          <header><h3>Janeiro</h3></header>
+          <p>Inauguracao da exposicao "O caminho da serpente"... [+]</p>
+        </article>
 
-  <article>
-    <header><h3>Janeiro</h3></header>
-    <p>
-     Inauguracao da exposicao 
-     "O caminho da serpente"...[+]
-    </p>
-  </article>
+        <article>
+          <header><h3>Fevereiro</h3></header>
+          <p>A incidencia da doenca em animais do zoologico de sao paulo comecou a chamar a atencao dos veterinarios... [+]</p>
+        </article>
 
-  <article>
-    <header><h3>Fevereiro</h3></header>
-    <p>
-    A incidencia da doenca em 
-    animais do zoologico de sao paulo
-    comecou a chamar a atencao dos
-    veterinarios...[+]
-    </p>
-  </article>
-
-  <article>
-    <header><h3>Marco</h3></header>
-    <p>
-     De 28 a 31 de marco, VIll forum
-     Brasileiro de Educacao
-     Ambiental...[+]
-    </p>
-  </article>
-</section>
-
-<section class="col" id="animal_mes">
-  <header>
-    <h2>Bicho do mes;</h2>
-  </header>
-  <img title="Animal del mes" alt="animal del mes" src="/Imagenes/animal_mes.png"/>   
-  <p>
-   As corujas s�o aves estrigiformes, das fam�lias dos titon�deos e estrig�deos. Tais aves possuem h�bitos not�vagos e voo silencioso devido � estrutura das penas, alimentando-se de pequenos mam�feros (principalmente de roedores), insetos e aranhas. 
-   Engolem suas refei��es por inteiro, para depois vomitarem pelotas com p�los e fragmentos de ossos. 
-   A supersti��o popular diz que adivinham a morte com o seu piar e esvoa�ar. Julgava-se tamb�m que essas aves gostam de azeite por visitarem as igrejas durante a noite, onde existiam lamparinas de azeite acesas. 
-   Na realidade, elas procuravam os insetos atra�dos pela luz das lamparinas. 
-   Os filhotes de corujas podem ser v�timas de outros predadores, como o gavi�o.
-   As corujas podem girar sua cabe�a e pesco�o em at� 270� em qualquer dire��o. 
-   O s�mbolo da deusa grega da sabedoria, Atena, � a coruja. 
-   Tamb�m considerada o s�mbolo da filosofia. 
-  </p>
-</section>
-<section class="col" id="redes_sociales">
-  <header><h2>Redes Sociais</h2></header>
-  <ul>
-    <li class="red_email">
-      <a href="#"><div class="icon"></div><div>Email</div></a>
-    </li>
-    <li class="red_facebook">
-      <a href="#"><div class="icon"></div><div>Facebook</div></a>
-    </li>
-    <li class="red_twitter">
-      <a href="#"><div class="icon"></div><div>Twitter</div></a>
-    </li>
-    <li class="red_rss">
-      <a href="#"><div class="icon"></div><div>Feed Rss</div></a>
-    </li>
-  </ul>
-</section>
-</div>
-
- <aside id="pinguino"></aside>
-<footer id="footer_principal">
- <section class="content_principal">
-    <div class="logo"></div>
-    <address>
-        Avenida Migues Estefano,4241-Agua Funda
-        <br>
-        Fone:(11)5073-0811 / Fax:(11)5058-0564
-        <br>
-       Fundacao Parque Zoologico de Sao Paulo
-    </address>
-    <blockquote>
+        <article>
+          <header><h3>Marco</h3></header>
+          <p>De 28 a 31 de marco, VII Forum Brasileiro de Educacao Ambiental... [+]</p>
+        </article>
+      </section>
+      <section class="col" id="animal_mes">
+        <header><h2>Bicho do mês</h2></header>
+        <img title="Animal do mês" alt="animal do mês" src="Imagenes/animal_mes.png"/>
         <p>
-          "Apenas aquele que conhece verdadeiramente os animais
-           <br>e capaz de compreender plenamente 
-            <br> o carater unico do homem."
-         
+          As corujas são aves estrigiformes, das famílias dos titonídeos e estrigídeos.
+          Possuem hábitos noturnos e voo silencioso devido à estrutura das penas, alimentando-se de pequenos mamíferos e insetos.
+          São símbolo da deusa grega Atena e da sabedoria.
+        </p>
+      </section>
+      <section class="col" id="redes_sociales">
+        <header><h2>Redes Sociais</h2></header>
+        <ul>
+          <li class="red_email">
+               <img src="/Imagenes/email.png"alt="Email"/>
+            <a href="#">
+              <div class="icon"></div><div>Email</div></a></li>
+          <li class="red_facebook">
+              <img src="/Imagenes/facebook.png" alt="Facebook"/>
+            <a href="#">
+              <div class="icon"></div><div>Facebook</div></a></li>
+          <li class="red_twitter">
+              <img src="/Imagenes/twitter.png" alt="Twitter"/>
+            <a href="#">
+              <div class="icon"></div><div>Twitter</div></a></li>
+          <li class="red_rss">
+              <img src="/Imagenes/rss.png" alt="Feed Rss"/>
+            <a href="#">
+              <div class="icon"></div><div>Feed Rss</div></a></li>
+        </ul>
+      </section>
+      <aside id="pinguino"></aside>
+    </div>
+  </div> 
+  <footer id="footer_principal">
+    <section class="content_principal">
+      <div class="logo"></div>
+      <address>
+        Avenida Migues Estefano, 4241 - Agua Funda<br>
+        Fone: (11)5073-0811 / Fax: (11)5058-0564<br>
+        Fundacao Parque Zoologico de Sao Paulo
+      </address>
+
+      <blockquote>
+        <p>
+          "Apenas aquele que conhece verdadeiramente os animais<br>
+          é capaz de compreender plenamente<br>
+          o caráter único do homem."
         </p>
         <h3>Konrad Lorenz</h3>
-    </blockquote>
-    <div class="linea"></div>
-    <small>
-        Zoologico Sao paulo
-        &copy; 2012
-    </small>
- </section>
-</footer>
+      </blockquote>
 
+      <div class="linea"></div>
+      <small>Zoologico Sao Paulo &copy; 2012</small>
+    </section>
+  </footer>
+</body>
+</html>

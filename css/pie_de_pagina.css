@@ -2,8 +2,8 @@
     height: 100%;
     font-size: 12px;
     background-color: rgba (184, 187, 187,0.2);
-    border-left: 1px dashed #666;
-    border-right: 1px dashed #666;
+    border-left: none !important;
+    border-right: none !important;
 }
 #footer_principal .logo,
 #footer_principal address,
@@ -15,7 +15,7 @@
     margin-top: 45px;
     width: 132px;
     height: 170px;
-    border: 1px solid #666;
+    border: none !important;
     background-image: url(/Imagenes/logo_footer.png);
 }
 #footer_principal address, #footer_principal blockquote {
@@ -24,18 +24,20 @@
 }
 #footer_principal address {
     margin-left: 50px;
-    border: 1px solid #666;
+    border: none !important;
+    color: rgb(144, 79, 56)
 }
 #footer_principal blockquote {
     width: 363px;
     font-style:italic;
     text-align: right;
     float: right;
-    border: 1px solid #666;
+    border: none !important;
 
 }
 #footer_principal blockquote h3 {
     font-style: normal;
+    color: rgb(144, 79, 56); 
 }
 #footer_principal .linea {
     position: relative;
@@ -54,7 +56,8 @@
     margin-top: 23px;
     font-size: 12px;
     margin-left: 50px;
-    border: 1px solid #666;
+    border: none;
     background-color: rgba (184,187,187,0.5 );
+    color: rgb(144, 79, 56)
 
 }
